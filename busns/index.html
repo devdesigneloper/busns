@@ -208,6 +208,26 @@
         .slide.active {
             opacity: 1;
         }
+        /* حل مشكلة تداخل الأقسام */
+section {
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    clear: both !important;
+    overflow: hidden; /* لاحتواء العناصر العائمة داخل القسم */
+}
+
+/* إصلاح شبكة الخدمات لتظهر بجانب بعضها */
+#services .grid {
+    display: grid !important;
+}
+
+/* التأكد من ملء الصور للمساحة بالكامل */
+.store-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
     </style>
 </head>
 
